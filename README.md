@@ -2,6 +2,10 @@
 
 A portfolio prototype for transforming hospital admission data into a relational star schema for downstream analytics and predictive modelling. This is not a clinically validated system.
 
+## Quick start: credential-free demo
+
+A separate DuckDB implementation uses deterministic synthetic data and exposes a facility-level KPI mart. No database password or cloud account is required. See [setup and validation](docs/credential-free-demo.md). The legacy MySQL implementation is described below.
+
 ## Business problem
 
 Hospital capacity planning benefits from reliable admission-level data and consistent measures of length of stay. The project explores how a dimensional warehouse can support this analysis.
