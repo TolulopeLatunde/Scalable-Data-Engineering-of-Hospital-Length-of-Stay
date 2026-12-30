@@ -1,6 +1,6 @@
 # Hospital length-of-stay data warehouse
 
-I built this prototype to turn admission records into a star schema for length-of-stay reporting. The DuckDB demo uses synthetic records so the warehouse and its checks can be explored locally.
+This warehouse prototype turns admission records into a star schema for length-of-stay reporting. The DuckDB demo uses synthetic records so the warehouse and its checks can be explored locally.
 
 ## Quick start: credential-free demo
 
